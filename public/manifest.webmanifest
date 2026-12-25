@@ -1,0 +1,59 @@
+{
+  "name": "LeadTrack – Smart Lead Management",
+  "short_name": "LeadTrack",
+  "description": "Multi-Role Lead Management and Performance Tracking Platform",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0F1F3D",
+  "theme_color": "#0F1F3D",
+  "lang": "en",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    {
+      "src": "/icons/leadtrack-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/leadtrack-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/leadtrack-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/leadtrack-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Lead",
+      "short_name": "Add Lead",
+      "url": "/leads?action=new",
+      "icons": [{ "src": "/icons/leadtrack-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Follow-Ups",
+      "short_name": "Follow-Ups",
+      "url": "/follow-ups",
+      "icons": [{ "src": "/icons/leadtrack-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Meetings",
+      "short_name": "Meetings",
+      "url": "/meetings",
+      "icons": [{ "src": "/icons/leadtrack-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

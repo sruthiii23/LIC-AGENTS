@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0F1F3D" />
+    <title>Offline – LeadTrack</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #f4f7fa;
+        color: #0f172a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 24px;
+        box-sizing: border-box;
+      }
+      .card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 32px 24px;
+        max-width: 400px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(15, 31, 61, 0.08);
+        border: 1px solid #e2e8f0;
+      }
+      .badge {
+        display: inline-block;
+        background: #fef3c7;
+        color: #92400e;
+        font-weight: 600;
+        font-size: 12px;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+      }
+      h1 {
+        font-size: 20px;
+        margin: 0 0 8px;
+        color: #0f1f3d;
+      }
+      p {
+        font-size: 14px;
+        line-height: 1.5;
+        color: #64748b;
+        margin: 0 0 24px;
+      }
+      button {
+        width: 100%;
+        height: 46px;
+        border: none;
+        border-radius: 10px;
+        background: #0f1f3d;
+        color: #fff;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">You are offline</div>
+      <h1>LeadTrack Connection Paused</h1>
+      <p>
+        We could not reach the server. Please check your mobile data or Wi-Fi connection.
+        Changes queued safely will synchronize automatically when you are back online.
+      </p>
+      <button onclick="window.location.reload()">Try Again</button>
+    </div>
+  </body>
+</html>
